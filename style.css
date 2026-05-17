@@ -1,0 +1,56 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+body{
+background:linear-gradient(to right,#0f172a,#312e81);
+min-height:100vh;
+color:white;
+}
+.container{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+.card{
+width:350px;
+padding:40px;
+display:flex;
+flex-direction:column;
+gap:15px;
+background:rgba(255,255,255,0.1);
+border-radius:20px;
+backdrop-filter:blur(10px);
+}
+.card input{
+padding:12px;
+border:none;
+border-radius:10px;
+}
+.btn,button{
+padding:12px;
+background:#38bdf8;
+border:none;
+border-radius:10px;
+color:white;
+text-decoration:none;
+text-align:center;
+cursor:pointer;
+}
+.dashboard{
+padding:40px;
+}
+table{
+width:100%;
+margin-top:20px;
+background:white;
+color:black;
+border-collapse:collapse;
+}
+table td,table th{
+padding:12px;
+border:1px solid #ccc;
+}
